@@ -1,49 +1,101 @@
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
+
+<h1 align="center">Geovane Nogueira</h1>
+<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" width="300" align="right">
 
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Hello+folks!;I'm+Geovane+Nogueira;&font=Fira%20Code&center=true&width=380&height=50&duration=3000&pause=1000" alt="Example Usage - README Typing SVG">
-</p>
-<p align="left"> 
-  💻 I recently worked on a project to implement an ERP for a hotel using Excel VBA (client's choice).
-</p>
-<p align="left">
-  💻 I also worked on SQL databases, all connected to this company's own ERP.
-</p>
-<p align="left">
-  💼 At the moment i'm specializing in Data Analysis at Alura, using tools such as Power BI, Python and SQL.
-</p>
-<p align="left">
-  🔭  I'm looking to collaborate on projects.
-  
+
+<p align="center">
+  <strong>Systems Analyst & Software Developer</strong>
 </p>
 
-<p>
-
-  <img align="center" alt="Nane-SQL" height="30" widght="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />
-  <img align="center" alt="Nane-MySql" height="30" widght="40"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
-  <img align="center" alt="Nane-SQlite" height="30" widght="40"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" />
-  <img align="center" alt="Nane-Python" height="30" widght="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img align="center" alt="Nane-PBi" height="30" widght="40" src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=white"/>   
+<p align="center">
+  Backend Development • API Integrations • Full Stack • Data Analytics
 </p>
 
-  #
-
-<div>
-
-  <a href= "https://www.linkedin.com/in/geovane-nogueirajr/" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  <a href= "https://www.instagram.com/nanenogueira_/" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"/>
-  <a href= "https://api.whatsapp.com/send/?phone=%2B5551996504665&text&type=phone_number&app_absent=0" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-  <a href= "mailto:geovane.amador@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  <a href= "https://www.glassdoor.com.br/member/profile" target="_blank"><img src="https://img.shields.io/badge/Glassdoor-00A162?style=for-the-badge&logo=Glassdoor&logoColor=white"/>
-  <a href= "https://profile.indeed.com/?hl=pt_BR&co=BR&from=gnav-homepage" target="_blank"><img src="https://img.shields.io/badge/indeed-003A9B?style=for-the-badge&logo=indeed&logoColor=white"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/geovane-nogueirajr/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:geovane.amador@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 
+---
 
+<h3>About Me</h3>
+Systems Analyst and Software Developer from Brazil, working with financial systems, REST APIs, payment card integrations and relational databases.
 
-  
-</div>
+My background in Business Intelligence and Data Analytics complements my software development experience, allowing me to approach technical challenges from both engineering and business perspectives.
 
+Currently expanding my expertise in full-stack development, software architecture and open-source collaboration.
 
+<br clear="all">
 
+## Tech Stack
 
+### Backend Development
+
+[![Backend](https://skillicons.dev/icons?i=php,python)](https://skillicons.dev)
+
+### Frontend & Frameworks — Currently Learning
+
+[![Frontend](https://skillicons.dev/icons?i=laravel,react,js,html,css)](https://skillicons.dev)
+
+### Databases & Business Intelligence
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-333333?style=for-the-badge)
+
+### Development Tools & Infrastructure
+
+[![Tools](https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode)](https://skillicons.dev)
+
+---
+
+## Open Source Contributions
+
+### Laravel Framework
+
+[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://github.com/laravel/framework)
+
+Improved the `Enumerable::filter()` callback type annotation to accurately reflect both value and key parameters, improving static analysis without changing runtime behavior.
+
+| Validation | Result |
+|---|---|
+| Local PHPUnit tests | 2 passed |
+| Assertions | 8 passed |
+| Official CI checks | 64 passed |
+| Merge conflicts | None |
+
+[![Pull Request](https://img.shields.io/github/pulls/detail/state/laravel/framework/62888?style=for-the-badge&label=Pull%20Request%20%2362888)](https://github.com/laravel/framework/pull/62888)
+
+---
+
+## Featured Projects
+
+| Repository | Focus |
+|---|---|
+| [Data Analytics SQL](https://github.com/GeovaneNogueira/Data-Analytics-SQL) | SQL & Data Analytics |
+| [Python Data Project](https://github.com/GeovaneNogueira/Projeto_Dados_Python) | Python & Data Analysis |
+| [SQL Cafeteria](https://github.com/GeovaneNogueira/Portifolio-SQL-Cafeteria) | SQL Portfolio Project |
+
+---
+
+## Professional Interests
+
+- Backend & Full Stack Development
+- REST APIs & Systems Integration
+- Software Architecture
+- Database Engineering
+- Open Source Development
+- Business Intelligence
+
+---
+
+<p align="center">
+  Open to technical discussions, professional connections and open-source collaboration.
+</p>
